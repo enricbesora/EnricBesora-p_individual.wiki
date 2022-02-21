@@ -1,0 +1,1 @@
+En aquesta practica he creat el usuari de github, he posat les diferents issues que es faran en el projecte i finalment aquesta wiki.
