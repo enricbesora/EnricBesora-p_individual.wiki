@@ -1,0 +1,2 @@
+En aquesta practica he fet el token, i li he posat un estil i centrat a totes les pagines que tinc en aquest moment. Les explicacions de con s'han fet aquestes tasques estan millor explicades a cada issue per cada tasca que s'havia de fer.
+No hi ha hagut cap problema gran dins de fer aquesta practica, pero si que vaig estar una bona estona per entendre perfectament el grid i com funciona, pero ara ja el se fer servir.
