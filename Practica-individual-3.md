@@ -1,0 +1,1 @@
+La practica ja esta feta, les coses que he fet estan posades a cada issue. No hi ha hagut cap problema gran, m'ha costat una mica el setTimer pero ho he arreglat facil.
